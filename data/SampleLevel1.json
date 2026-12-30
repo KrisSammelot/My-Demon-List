@@ -3,14 +3,14 @@
     "name": "Cataclysm",
     "author": "Ggb0y",
     "creators": ["Ggb0y"],
-    "verifier": "Ggb0y",
-    "verification": "https://youtube.com",
+    "verifier": "Riot",
+    "verification": "https://youtu.be",
     "percentToQualify": 100,
     "password": "666777",
     "records": [
         {
             "user": "KovixGD",
-            "link": "https://youtu.be/oclRo7nRuxI?si=Z5ieF6ZvGjQ1i-Oo",
+            "link": "https://youtu.be",
             "percent": 100,
             "hz": 720
         }
